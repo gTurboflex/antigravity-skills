@@ -1,0 +1,11 @@
+{
+  "name": "office-documents",
+  "displayName": "Office Documents (Anthropic Skills)",
+  "description": "Create, read, edit, and analyze Word (.docx), PDF (.pdf), PowerPoint (.pptx), and Excel/CSV (.xlsx) files.",
+  "repository": "https://github.com/anthropics/skills",
+  "suggestedPrompts": [
+    "Оформи раздел дипломной работы в формате .docx",
+    "Собери презентацию для защиты диплома в .pptx",
+    "Проанализируй таблицу данных и подготовь сводку в .xlsx"
+  ]
+}
